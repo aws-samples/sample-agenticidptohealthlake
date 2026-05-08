@@ -1,0 +1,9 @@
+boto3==1.40.69
+strands-agents==1.15.0
+strands-agents-tools==0.2.14
+python-dateutil==2.9.0.post0
+requests==2.32.5
+bedrock-agentcore==1.0.5
+bedrock-agentcore-starter-toolkit==0.1.32
+aws-opentelemetry-distro
+pyyaml==6.0.3

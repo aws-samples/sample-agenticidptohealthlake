@@ -1,0 +1,12 @@
+node_modules
+packaging
+cdk.out
+agentcore/Dockerfile
+agentcore/.bedrock*
+agentcore/.docker*
+agentcore/__pycache__
+cdk.context.json
+output.json
+package-lock.json
+.DS_Store
+.env
